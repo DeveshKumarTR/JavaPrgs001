@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><DatabaseConfig xmlns="https://www.oledb.com/dbConnector">
+<sql id="1">
+<JDBC_DRIVER>com.mysql.jdbc.Driver</JDBC_DRIVER>
+<DB_URL>jdbc:mysql://localhost:3306</DB_URL>
+<USER>root</USER>
+<PASS>root123</PASS>
+</sql>
+<sql id="2">
+<JDBC_DRIVER>com.oracle.jdbc.Driver</JDBC_DRIVER>
+<DB_URL>jdbc:oracle://localhost:1111/</DB_URL>
+<USER>root</USER>
+<PASS>root123</PASS>
+</sql>
+</DatabaseConfig>

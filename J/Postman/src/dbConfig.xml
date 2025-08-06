@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>  
+
+<DatabaseConfig>
+ <!--    <sql ID="1">
+		  <JDBC_DRIVER>com.mysql.jdbc.Driver</JDBC_DRIVER>  
+		  <DB_URL>jdbc:mysql://localhost:3306/</DB_URL>  
+		  <USER>root</USER>  
+		  <PASS>root123</PASS>  
+     </sql>
+       <sql ID="2">
+ 		  <JDBC_DRIVER>"com.oracle.jdbc.Driver"</JDBC_DRIVER>  
+		  <DB_URL>"jdbc:oracle://localhost:1111/"</DB_URL>  
+		  <USER>"root"</USER>  
+		  <PASS>"root123"</PASS>  
+     </sql>
+     <sql ID="3">
+          <JDBC_DRIVER>"com.graph.jdbc.Driver"</JDBC_DRIVER>  
+		  <DB_URL>"jdbc:graph://localhost:2222/"</DB_URL>  
+		  <USER>"root"</USER>  
+		  <PASS>"root123"</PASS>
+     </sql>
+     <sql ID="4">
+          <JDBC_DRIVER>"com.amazonRds.jdbc.Driver"</JDBC_DRIVER>  
+		  <DB_URL>"jdbc:amazonRds://localhost:3333/"</DB_URL>  
+		  <USER>"root"</USER>  
+		  <PASS>"root123"</PASS>
+     </sql> -->
+     <sql ID="5">
+          <JDBC_DRIVER>"org.postgreesql.Driver"</JDBC_DRIVER>  
+		  <DB_URL>"jdbc:postgresql://192.168.1.38:5432/"</DB_URL>  
+		  <USER>"postgre"</USER>  
+		  <PASS>"2ndJan78"</PASS>
+     </sql> 
+     
+</DatabaseConfig>  
